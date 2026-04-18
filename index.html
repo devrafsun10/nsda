@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NSDA</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <!-- navbar started from here -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/pages/about.html" target="_blank">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/pages/faq.html" target="_blank">FAQs</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="/pages/contacts.html" target="_blank">Contacts</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Dropdown
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Action</a></li>
+                <li><a class="dropdown-item" href="#">Another action</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="#">Something else here</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </li>
+            <li class="nav-item">
+             <p id="date"></p>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- navbar ended here -->
+    <!-- banner section started from here -->
+    <div id="carouselExampleIndicators" class="carousel slide">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="0"
+          class="active"
+          aria-current="true"
+          aria-label="Slide 1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="1"
+          aria-label="Slide 2"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselExampleIndicators"
+          data-bs-slide-to="2"
+          aria-label="Slide 3"
+        ></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="https://images.pexels.com/photos/33535726/pexels-photo-33535726.jpeg?_gl=1*5kgpdr*_ga*MzQ0Nzg5NzY5LjE3NzY1Mzg3MzI.*_ga_8JE65Q40S6*czE3NzY1Mzg3MzIkbzEkZzEkdDE3NzY1Mzg5MTYkajE1JGwwJGgw"
+            class="d-block w-100"
+            alt="..."
+            height="500"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.pexels.com/photos/33535727/pexels-photo-33535727.jpeg?_gl=1*5kgpdr*_ga*MzQ0Nzg5NzY5LjE3NzY1Mzg3MzI.*_ga_8JE65Q40S6*czE3NzY1Mzg3MzIkbzEkZzEkdDE3NzY1Mzg5MTYkajE1JGwwJGgw"
+            class="d-block w-100"
+            alt="..."
+            height="500"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://images.pexels.com/photos/33535728/pexels-photo-33535728.jpeg?_gl=1*5kgpdr*_ga*MzQ0Nzg5NzY5LjE3NzY1Mzg3MzI.*_ga_8JE65Q40S6*czE3NzY1Mzg3MzIkbzEkZzEkdDE3NzY1Mzg5MTYkajE1JGwwJGgw"
+            class="d-block w-100"
+            alt="..."
+            height="500"
+          />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- banner section ended here -->
+    <!-- about us section started from here -->
+    <section class="py-5 bg-light" id="about">
+      <div class="container px-5 my-5">
+        <div class="row gx-5 align-items-center">
+          <!-- Image Column -->
+          <div class="col-lg-6">
+            <img
+              class="img-fluid rounded mb-5 mb-lg-0"
+              src="https://picsum.photos/seed/picsum/400/400"
+              alt="About Us Image"
+            />
+          </div>
+          <!-- Text Column -->
+          <div class="col-lg-6">
+            <h2 class="fw-bolder">About Head of Company</h2>
+            <p class="lead fw-normal text-muted mb-4">
+              We are dedicated to providing the best web experiences. Our team
+              works tirelessly to innovate and deliver value to our clients
+              worldwide.
+            </p>
+            <p class="text-muted">
+              Founded in 2020, we started as a small group of enthusiasts and
+              have grown into a global leader in digital solutions. We believe
+              in transparency, quality, and user-centric design.
+            </p>
+            <a class="btn btn-primary btn-lg" href="#services">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about us section ended here -->
+    <!-- course section started from here -->
+  <section>
+       
+      <div class="container mt-5">
+         <h5 class="modal-title text-center mb-4">Our Courses</h5>
+        <div class="row">
+      <div class="col-4">
+        <div class="card" style="width: 18rem">
+          <img src="https://picsum.photos/200" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up the
+              bulk of the card’s content.
+            </p>
+            <a href="#" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-4">
+        <div class="card" style="width: 18rem">
+          <img src="https://picsum.photos/200" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up the
+              bulk of the card’s content.
+            </p>
+            <a href="#" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-4">
+        <div class="card" style="width: 18rem">
+          <img src="https://picsum.photos/200" class="card-img-top" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up the
+              bulk of the card’s content.
+            </p>
+            <a href="#" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+    </div>
+  </section>
+    <!-- course section ended here -->
+
+    <!-- image gallery section started from here -->
+     <section>
+        <div class="container mt-5">
+             <h5 class="modal-title text-center mb-4">Image Gallery</h5>
+            <div class="row row-gap-4">
+                <div class="col-4">
+                    <img src="https://picsum.photos/400" class="img-fluid" alt="Gallery Image 1" />
+                </div>
+                <div class="col-4">
+                    <img src="https://picsum.photos/400" class="img-fluid" alt="Gallery Image 1" />
+                </div>
+                <div class="col-4">
+                    <img src="https://picsum.photos/400" class="img-fluid" alt="Gallery Image 1" />
+                </div>
+                <div class="col-4">
+                    <img src="https://picsum.photos/400" class="img-fluid" alt="Gallery Image 1" />
+                </div>
+                <div class="col-4">
+                    <img src="https://picsum.photos/400" class="img-fluid" alt="Gallery Image 1" />
+                </div>
+                <div class="col-4">
+                    <img src="https://picsum.photos/400" class="img-fluid" alt="Gallery Image 1" />
+                </div>
+            </div>
+        </div>
+     </section>
+    <!-- image gallery section ended here -->
+     <!-- footer started from here -->
+      <div class="container"> <footer class="py-3 my-4"> <ul class="nav justify-content-center border-bottom pb-3 mb-3"> <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li> <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li> </ul> <p class="text-center text-body-secondary">© 2025 Company, Inc</p> </footer> </div>
+     <!-- footer ended here -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
